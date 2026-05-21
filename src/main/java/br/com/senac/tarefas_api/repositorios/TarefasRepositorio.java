@@ -13,6 +13,6 @@ public interface TarefasRepositorio extends JpaRepository<Tarefas, Long> {
 
     List<Tarefas> findByNomeContaining(String nome);
 
-    List<Tarefas> findByIdadeGreaterThan(LocalDate dataInicio);
+    List<Tarefas> findByDataInicioGreaterThan(LocalDate dataInicio);
 
 }

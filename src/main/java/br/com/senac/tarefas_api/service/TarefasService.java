@@ -24,7 +24,7 @@ public class TarefasService {
         }
 
         if(filtro.getDataInicio() != null) {
-            return tarefasRepositorio.findByIdadeGreaterThan(filtro.getDataInicio());
+            return tarefasRepositorio.findByDataInicioGreaterThan(filtro.getDataInicio());
         }
 
         return tarefasRepositorio.findAll();
